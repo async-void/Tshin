@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Copilot_20260705_103342.png" alt="Tshin Banner" width="800">
+  <img src="Tshin/Assets/Copilot_20260705_105142.png" alt="Tshin Banner" width="800">
 </p>
 
 # Tshin
